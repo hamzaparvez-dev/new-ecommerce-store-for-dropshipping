@@ -1,18 +1,20 @@
 <?php
 
-namespace App\Models\Attribute;
+namespace App\Models;
 
 use App\Models\Product;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 
-class SizeAttribute extends Model
+class Color extends Model
 {
     use HasFactory;
 
     public function products(): BelongsToMany
     {
-        return $this->belongsToMany(Product::class, 'presentations')->distinct();
+        return $this->belongsToMany(Product::class, 'skus');
     }
+
+
 }

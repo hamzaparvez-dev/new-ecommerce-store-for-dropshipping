@@ -5,7 +5,7 @@ namespace App\Http\Resources;
 use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\JsonResource;
 
-class PresentationResource extends JsonResource
+class SkuSizeResource extends JsonResource
 {
     /**
      * Transform the resource into an array.
@@ -17,11 +17,8 @@ class PresentationResource extends JsonResource
         return [
             'id' => $this->id,
             'name' => $this->name,
-            'code' => $this->code,
-            'stock' => boolval($this->stock),
-            'default' => $this->default,
-            'color' => new ColorAttributeResource($this->whenLoaded('color')),
-            'size' => new SizeAttributeResource($this->whenLoaded('size')),
+            'slug' => $this->slug,
+            'stock' => $this->pivot->stock,
         ];
     }
 }
