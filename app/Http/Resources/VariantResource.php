@@ -5,7 +5,7 @@ namespace App\Http\Resources;
 use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\JsonResource;
 
-class SkuResource extends JsonResource
+class VariantResource extends JsonResource
 {
     /**
      * Transform the resource into an array.
@@ -16,13 +16,14 @@ class SkuResource extends JsonResource
     {
         return [
             'id' => $this->id,
-            'code' => $this->code,
+            'ref' => $this->ref,
             'default' => $this->default,
             'thumb' => $this->thumb,
             'img' => $this->img,
             'images' => $this->whenLoaded('images'),
             'color' => new ColorResource($this->whenLoaded('color')),
-            'sizes' => SkuSizeResource::collection($this->whenLoaded('sizes')),
+            'sizes' => VariantSizeResource::collection($this->whenLoaded('sizes')),
+            'product' => new ProductResource($this->whenLoaded('product')),
         ];
     }
 }

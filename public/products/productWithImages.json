@@ -52322,23 +52322,6 @@
             {
                 "color": {
                     "name": "Surtido3",
-                    "colorImage": null
-                },
-                "images": [
-                    "/img/products/ropa-interior/pack-x-3-boxer-medio-459-surtido3-0.jpg",
-                    "/img/products/ropa-interior/pack-x-3-boxer-medio-459-surtido3-1.jpg",
-                    "/img/products/ropa-interior/pack-x-3-boxer-medio-459-surtido3-2.jpg",
-                    "/img/products/ropa-interior/pack-x-3-boxer-medio-459-surtido3-3.jpg",
-                    "/img/products/ropa-interior/pack-x-3-boxer-medio-459-surtido3-4.jpg",
-                    "/img/products/ropa-interior/pack-x-3-boxer-medio-459-surtido3-5.jpg",
-                    "/img/products/ropa-interior/pack-x-3-boxer-medio-459-surtido3-6.jpg"
-                ],
-                "img": "/img/products/ropa-interior/pack-x-3-boxer-medio-459-surtido3.jpg",
-                "thumb": "/img/products/ropa-interior/thumb/pack-x-3-boxer-medio-459-surtido3.jpg"
-            },
-            {
-                "color": {
-                    "name": "Surtido3",
                     "colorImage": "https://www.patprimo.com/on/demandware.static/-/Sites-storefront_catalog_pat/default/dw6d5b6a67/images/swatch/pickers/10220-222.jpg"
                 },
                 "images": [
