@@ -19,6 +19,7 @@ class VariantSizeResource extends JsonResource
             'name' => $this->name,
             'slug' => $this->slug,
             'stock' => $this->pivot->stock,
+            'skuId' => $this->pivot->id,
         ];
     }
 }
