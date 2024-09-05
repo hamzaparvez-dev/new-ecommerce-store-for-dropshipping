@@ -3,20 +3,21 @@ import { Link } from '@inertiajs/react'
 import React from 'react'
 
 
-const SelectColor = ({ product }) => {
+const ColorVariants = ({ product, variants }) => {
+    // console.log(variants)
     return (
         <div>
             <h3 className="text-sm font-medium text-gray-900 mb-4">Variantes</h3>
             <div className='flex gap-4 flex-wrap'>
-                {product.variants.map((variant) => (
-                    variant.stock > 0 ? (
+                {variants.map((variant) => (
+                    variant.inStock > 0 ? (
                         <Link
                             preserveScroll
                             key={variant.id}
-                            href={route("product", { slug: product.slug, color: variant.color.slug })}
+                            href={route("product", { slug: variant.slug, ref: variant.ref })}
                             className={"rounded-md overflow-hidden  " +
                                 (
-                                    product.variant.id == variant.id
+                                    product.id == variant.id
                                         ? "ring-2 ring-primary-500 "
                                         : 'hover:ring-2 hover:ring-primary-500'
                                 )}
@@ -50,8 +51,6 @@ const SelectColor = ({ product }) => {
                                 </svg>
                             </span>
                         </div>
-
-
                     )
                 ))}
             </div>
@@ -59,4 +58,4 @@ const SelectColor = ({ product }) => {
     )
 }
 
-export default SelectColor
+export default ColorVariants
