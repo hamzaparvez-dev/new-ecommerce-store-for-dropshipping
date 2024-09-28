@@ -1047,7 +1047,7 @@
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44720026",
-        "entry": "Tennis ref. m145954g-1",
+        "entry": "Tennis m145954g-1",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -1434,7 +1434,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30680035",
-        "entry": "Mocasines Ref. 2009",
+        "entry": "Mocasines 2009",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -1481,12 +1481,12 @@
         "id": 20
     },
     {
-        "name": "Mocasines Ref. Ang1222",
+        "name": "Mocasines Ang1222",
         "price": "118930.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30680047",
-        "entry": "Mocasines ref. ang1222",
+        "entry": "Mocasines ang1222",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -2296,12 +2296,12 @@
         "id": 31
     },
     {
-        "name": "Espadrilles Ref. Yf-23S",
+        "name": "Espadrilles 23S",
         "price": "159900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30700025",
-        "entry": "Espadrilles ref. yf-23s",
+        "entry": "Espadrilles 23s",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -5172,12 +5172,12 @@
         "id": 69
     },
     {
-        "name": "Tacos Ref. Taco22",
+        "name": "Tacos Taco22",
         "price": "129900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30710032",
-        "entry": "Tacos ref. taco22",
+        "entry": "Tacos taco22",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -7569,7 +7569,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30670014",
-        "entry": "Botas Botines Ref. Jc-387",
+        "entry": "Botas Botines Jc-387",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -9867,12 +9867,12 @@
         "id": 128
     },
     {
-        "name": "Baletas Ref. Dnb02",
+        "name": "Baletas Dnb02",
         "price": "99900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30660029",
-        "entry": "Baletas ref. Dnb02",
+        "entry": "Baletas Dnb02",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -10691,12 +10691,12 @@
         "id": 138
     },
     {
-        "name": "Pañuelos Ref. Mixto 4",
+        "name": "Pañuelos Mixto 4",
         "price": "42900.00",
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44770021",
-        "entry": "Pañuelos ref. mixto 4",
+        "entry": "Pañuelos mixto 4",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -14063,7 +14063,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30670018",
-        "entry": "Botas Botines Ref. Pam-01",
+        "entry": "Botas Botines Pam-01",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -19475,12 +19475,12 @@
         "id": 251
     },
     {
-        "name": "Driver Ref. Driver-8",
+        "name": "Driver Driver-8",
         "price": "109950.00",
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44740035",
-        "entry": "Driver ref. driver-8",
+        "entry": "Driver driver-8",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -22242,7 +22242,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30680022",
-        "entry": "Mocasines Ref. Yf-120",
+        "entry": "Mocasines 120",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -28636,12 +28636,12 @@
         "id": 368
     },
     {
-        "name": "Sandalias Ref. 4085",
+        "name": "Sandalias 4085",
         "price": "139900.00",
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44690011",
-        "entry": "Sandalias ref. 4085",
+        "entry": "Sandalias 4085",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -30469,7 +30469,7 @@
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44470006",
-        "entry": "Bufanda ref. Sf1847 dimensiones: 1,83 m x 69 cm",
+        "entry": "Bufanda Sf1847 dimensiones: 1,83 m x 69 cm",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -32791,12 +32791,12 @@
         "id": 424
     },
     {
-        "name": "Sandalias Ref. Yf-27S",
+        "name": "Sandalias 27S",
         "price": "119900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30690067",
-        "entry": "Sandalias ref. yf-27s",
+        "entry": "Sandalias 27s",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -32847,12 +32847,12 @@
         "id": 425
     },
     {
-        "name": "Baletas Ref. Bpdn05",
+        "name": "Baletas Bpdn05",
         "price": "99900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30660033",
-        "entry": "Baletas ref. bpdn05",
+        "entry": "Baletas bpdn05",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -35533,12 +35533,12 @@
         "id": 460
     },
     {
-        "name": "Baletas Ref. Dnb01",
+        "name": "Baletas Dnb01",
         "price": "99900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30660028",
-        "entry": "Baletas ref. Dnb01",
+        "entry": "Baletas Dnb01",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -39251,12 +39251,12 @@
         "id": 509
     },
     {
-        "name": "Mocasines Ref. Yf-B133Pw",
+        "name": "Mocasines B133Pw",
         "price": "139900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30680050",
-        "entry": "Mocasines Ref. Yf-B133Pw",
+        "entry": "Mocasines B133Pw",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -43304,12 +43304,12 @@
         "id": 560
     },
     {
-        "name": "Tennis Ref. Sstn01",
+        "name": "Tennis Sstn01",
         "price": "299900.00",
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44720051",
-        "entry": "Tennis Ref. Sstn01",
+        "entry": "Tennis Sstn01",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -47517,7 +47517,7 @@
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44740024",
-        "entry": "Driver ref. 488",
+        "entry": "Driver 488",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -52920,12 +52920,12 @@
         "id": 682
     },
     {
-        "name": "Sandalias Tacón Ref. Stgp04",
+        "name": "Sandalias Tacón Stgp04",
         "price": "159900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30690076",
-        "entry": "Sandalias tacón ref. stgp04",
+        "entry": "Sandalias tacón stgp04",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -54746,12 +54746,12 @@
         "id": 706
     },
     {
-        "name": "Pañuelos Ref. Mixto 3",
+        "name": "Pañuelos Mixto 3",
         "price": "42900.00",
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44770024",
-        "entry": "Pañuelos ref. mixto 3",
+        "entry": "Pañuelos mixto 3",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -55439,12 +55439,12 @@
         "id": 715
     },
     {
-        "name": "Oxford Ref. Mcr01P",
+        "name": "Oxford Mcr01P",
         "price": "299900.00",
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44730032",
-        "entry": "Oxford ref. mcr01p",
+        "entry": "Oxford mcr01p",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -56998,7 +56998,7 @@
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44730021",
-        "entry": "Oxford ref. man02",
+        "entry": "Oxford man02",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -61921,12 +61921,12 @@
         "id": 799
     },
     {
-        "name": "Cinturón Ref. C15560",
+        "name": "Cinturón C15560",
         "price": "79900.00",
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44640095",
-        "entry": "Cinturón ref. c15560",
+        "entry": "Cinturón c15560",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -62432,12 +62432,12 @@
         "id": 806
     },
     {
-        "name": "Botas Botines Ref. Ersonpat-4",
+        "name": "Botas Botines Ersonpat-4",
         "price": "104930.00",
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44670001",
-        "entry": "Botas botines ref. ersonpat-4",
+        "entry": "Botas botines ersonpat-4",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -62649,12 +62649,12 @@
         "id": 809
     },
     {
-        "name": "Botas Botines Ref. Btjc02",
+        "name": "Botas Botines Btjc02",
         "price": "219900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30670024",
-        "entry": "Botas botines ref. btjc02",
+        "entry": "Botas botines btjc02",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -65521,12 +65521,12 @@
         "id": 849
     },
     {
-        "name": "Sandalias Ref. Yf-810",
+        "name": "Sandalias 810",
         "price": "76930.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30690048",
-        "entry": "Sandalias ref. Yf-810",
+        "entry": "Sandalias 810",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -66019,12 +66019,12 @@
         "id": 856
     },
     {
-        "name": "Driver Ref. 45A031-1",
+        "name": "Driver 45A031-1",
         "price": "174930.00",
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44740036",
-        "entry": "Driver ref. 45a031-1",
+        "entry": "Driver 45a031-1",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -68866,7 +68866,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30720019",
-        "entry": "Tennis Ref. L13475E",
+        "entry": "Tennis L13475E",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -70220,7 +70220,7 @@
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44640074",
-        "entry": "Cinturón Reata Ref. Bt1644",
+        "entry": "Cinturón Reata Bt1644",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -86491,12 +86491,12 @@
         "id": 1116
     },
     {
-        "name": "Tennis Ref. 2033702",
+        "name": "Tennis 2033702",
         "price": "149900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30720034",
-        "entry": "Tennis ref. 2033702",
+        "entry": "Tennis 2033702",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -92458,7 +92458,7 @@
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44640076",
-        "entry": "Cinturón Reata Ref. Bt1647",
+        "entry": "Cinturón Reata Bt1647",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -93531,7 +93531,7 @@
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44640072",
-        "entry": "Cinturón Ref. Bt1650",
+        "entry": "Cinturón Bt1650",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -94941,7 +94941,7 @@
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44640086",
-        "entry": "Cinturón reata ref. Bt1706",
+        "entry": "Cinturón reata Bt1706",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -97805,12 +97805,12 @@
         "id": 1261
     },
     {
-        "name": "Sandalias Ref. Spdn01",
+        "name": "Sandalias Spdn01",
         "price": "109900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30690074",
-        "entry": "Sandalias ref. spdn01",
+        "entry": "Sandalias spdn01",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -99088,7 +99088,7 @@
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44490007",
-        "entry": "Gafas Ref. Smg-135",
+        "entry": "Gafas Smg-135",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -102579,12 +102579,12 @@
         "id": 1322
     },
     {
-        "name": "Sandalias Tacón Ref. Yf-26S",
+        "name": "Sandalias Tacón 26S",
         "price": "149900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30690066",
-        "entry": "Sandalias tacón ref. yf-26s",
+        "entry": "Sandalias tacón 26s",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -104612,12 +104612,12 @@
         "id": 1349
     },
     {
-        "name": "Bufanda Ref. Sf1878",
+        "name": "Bufanda Sf1878",
         "price": "69900.00",
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44470008",
-        "entry": "Bufanda ref. sf1878",
+        "entry": "Bufanda sf1878",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -106125,12 +106125,12 @@
         "id": 1369
     },
     {
-        "name": "Sandalias Ref. Sandyes1",
+        "name": "Sandalias Sandyes1",
         "price": "169900.00",
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44690012",
-        "entry": "Sandalias Ref. Sandyes1",
+        "entry": "Sandalias Sandyes1",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -106477,12 +106477,12 @@
         "id": 1374
     },
     {
-        "name": "Driver Ref. 45A013",
+        "name": "Driver 45A013",
         "price": "124950.00",
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44740038",
-        "entry": "Driver ref. 45a013",
+        "entry": "Driver 45a013",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -110896,12 +110896,12 @@
         "id": 1430
     },
     {
-        "name": "Tennis Ref. A126-221212(21)",
+        "name": "Tennis A126-221212(21)",
         "price": "129900.00",
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44720045",
-        "entry": "Tennis ref. a126-221212(21)",
+        "entry": "Tennis a126-221212(21)",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -114485,12 +114485,12 @@
         "id": 1478
     },
     {
-        "name": "Espadrilles Ref. Yf-24S",
+        "name": "Espadrilles 24S",
         "price": "109900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30700026",
-        "entry": "Espadrilles ref. yf-24s",
+        "entry": "Espadrilles 24s",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -119279,7 +119279,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30710020",
-        "entry": "Tacos Ref. Reftaco3",
+        "entry": "Tacos Reftaco3",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -130229,12 +130229,12 @@
         "id": 1683
     },
     {
-        "name": "Mocasines Ref. Ang1221",
+        "name": "Mocasines Ang1221",
         "price": "84950.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30680046",
-        "entry": "Mocasines ref. ang1221",
+        "entry": "Mocasines ang1221",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -135077,7 +135077,7 @@
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44740025",
-        "entry": "Driver ref. 3022- n",
+        "entry": "Driver 3022- n",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -139202,7 +139202,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30670016",
-        "entry": "Botas Botines Ref. Jc-425",
+        "entry": "Botas Botines Jc-425",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -140831,7 +140831,7 @@
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44740031",
-        "entry": "Driver ref. driver-2",
+        "entry": "Driver driver-2",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -146083,12 +146083,12 @@
         "id": 1883
     },
     {
-        "name": "Mocasines Ref. Yf-25S",
+        "name": "Mocasines 25S",
         "price": "119900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30680051",
-        "entry": "Mocasines ref. yf-25s",
+        "entry": "Mocasines 25s",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -149637,7 +149637,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30670017",
-        "entry": "Botas Botines Ref. Jc-419",
+        "entry": "Botas Botines Jc-419",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -153024,12 +153024,12 @@
         "id": 1975
     },
     {
-        "name": "Baletas Ref. Dnb03",
+        "name": "Baletas Dnb03",
         "price": "109900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30660030",
-        "entry": "Baletas ref. Dnb03",
+        "entry": "Baletas Dnb03",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -153076,12 +153076,12 @@
         "id": 1976
     },
     {
-        "name": "Baletas Ref. Bpdn04",
+        "name": "Baletas Bpdn04",
         "price": "99900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30660032",
-        "entry": "Baletas ref. bpdn04",
+        "entry": "Baletas bpdn04",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -155794,7 +155794,7 @@
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44690008",
-        "entry": "Sandalias ref. sb-09162",
+        "entry": "Sandalias sb-09162",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -157870,12 +157870,12 @@
         "id": 2038
     },
     {
-        "name": "Sandalias Tacón Ref. Teo24",
+        "name": "Sandalias Tacón Teo24",
         "price": "139900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30690078",
-        "entry": "Sandalias tacón ref. teo24",
+        "entry": "Sandalias tacón teo24",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -159226,12 +159226,12 @@
         "id": 2055
     },
     {
-        "name": "Sandalias Tacón Ref. Yf-R8-1",
+        "name": "Sandalias Tacón R8-1",
         "price": "79950.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30690064",
-        "entry": "Sandalias tacón ref. yf-r8-1",
+        "entry": "Sandalias tacón r8-1",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -161076,12 +161076,12 @@
         "id": 2081
     },
     {
-        "name": "Oxford Ref. Ersonpat-1",
+        "name": "Oxford Ersonpat-1",
         "price": "89950.00",
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44730022",
-        "entry": "Oxford ref. ersonpat-1",
+        "entry": "Oxford ersonpat-1",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -162438,12 +162438,12 @@
         "id": 2097
     },
     {
-        "name": "Billetera Ref. 200",
+        "name": "Billetera 200",
         "price": "59900.00",
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44650022",
-        "entry": "Billetera ref. 200",
+        "entry": "Billetera 200",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -165419,12 +165419,12 @@
         "id": 2134
     },
     {
-        "name": "Botas Botines Ref. Jc485",
+        "name": "Botas Botines Jc485",
         "price": "160930.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30670021",
-        "entry": "Botas botines ref. Jc485",
+        "entry": "Botas botines Jc485",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -165550,7 +165550,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30720028",
-        "entry": "Tenis Ref. Jm-09169",
+        "entry": "Tenis Jm-09169",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -171213,7 +171213,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30720029",
-        "entry": "Tennis Ref. 2031409",
+        "entry": "Tennis 2031409",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -174086,7 +174086,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30710018",
-        "entry": "Tacos Ref. Refch1",
+        "entry": "Tacos Refch1",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -174409,12 +174409,12 @@
         "id": 2251
     },
     {
-        "name": "Botas Botines Ref. Btjc01",
+        "name": "Botas Botines Btjc01",
         "price": "219900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30670023",
-        "entry": "Botas botines ref. btjc01",
+        "entry": "Botas botines btjc01",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -175730,7 +175730,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30680026",
-        "entry": "Mocasines Ref. Yf-412Tb",
+        "entry": "Mocasines 412Tb",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -175782,7 +175782,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30690051",
-        "entry": "Sandalias Tacón Ref. Teo-11",
+        "entry": "Sandalias Tacón Teo-11",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -175968,7 +175968,7 @@
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44640077",
-        "entry": "Cinturón Reata Ref. Bt1648",
+        "entry": "Cinturón Reata Bt1648",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -178437,12 +178437,12 @@
         "id": 2306
     },
     {
-        "name": "Driver Ref. 9015",
+        "name": "Driver 9015",
         "price": "199900.00",
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44740039",
-        "entry": "Driver ref. 9015",
+        "entry": "Driver 9015",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -180074,7 +180074,7 @@
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44640075",
-        "entry": "Cinturón Reata Ref. Bt1646",
+        "entry": "Cinturón Reata Bt1646",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -180328,7 +180328,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30680037",
-        "entry": "Mocasines Ref. Moca2",
+        "entry": "Mocasines Moca2",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -181415,12 +181415,12 @@
         "id": 2341
     },
     {
-        "name": "Botas Botines Ref. Btjc03",
+        "name": "Botas Botines Btjc03",
         "price": "249900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30670025",
-        "entry": "Botas botines ref. btjc03",
+        "entry": "Botas botines btjc03",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -183591,12 +183591,12 @@
         "id": 2369
     },
     {
-        "name": "Driver Ref. 45A045",
+        "name": "Driver 45A045",
         "price": "174930.00",
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44740037",
-        "entry": "Driver ref. 45a045",
+        "entry": "Driver 45a045",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -184642,7 +184642,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30710017",
-        "entry": "Tacos ref. Reftaco1",
+        "entry": "Tacos Reftaco1",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -184917,12 +184917,12 @@
         "id": 2387
     },
     {
-        "name": "Mocasines Ref. Yf-R236",
+        "name": "Mocasines R236",
         "price": "69950.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30680039",
-        "entry": "Mocasines ref. Yf-r236",
+        "entry": "Mocasines r236",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -190609,12 +190609,12 @@
         "id": 2462
     },
     {
-        "name": "Tennis Ref. Tenb03",
+        "name": "Tennis Tenb03",
         "price": "149900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30720039",
-        "entry": "Tennis ref. tenb03",
+        "entry": "Tennis tenb03",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -196340,12 +196340,12 @@
         "id": 2536
     },
     {
-        "name": "Mocasines Ref. Mcang01",
+        "name": "Mocasines Mcang01",
         "price": "127920.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30680052",
-        "entry": "Mocasines ref. Mcang01",
+        "entry": "Mocasines Mcang01",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -201104,7 +201104,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30700019",
-        "entry": "Espadrilles Ref. Anabel 22",
+        "entry": "Espadrilles Anabel 22",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -201844,7 +201844,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30680038",
-        "entry": "Mocasines Ref. Moca3",
+        "entry": "Mocasines Moca3",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -203525,12 +203525,12 @@
         "id": 2628
     },
     {
-        "name": "Espadrilles Ref. Espat01",
+        "name": "Espadrilles Espat01",
         "price": "159900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30700027",
-        "entry": "Espadrilles ref. espat01",
+        "entry": "Espadrilles espat01",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -203992,12 +203992,12 @@
         "id": 2634
     },
     {
-        "name": "Cinturón Ref. C15855",
+        "name": "Cinturón C15855",
         "price": "79900.00",
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44640096",
-        "entry": "Cinturón ref. c15855",
+        "entry": "Cinturón c15855",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -206726,12 +206726,12 @@
         "id": 2669
     },
     {
-        "name": "Pañuelos Ref. Mixto 2",
+        "name": "Pañuelos Mixto 2",
         "price": "42900.00",
         "department": "Hombre",
         "category": "Accesorios",
         "ref": "44770023",
-        "entry": "Pañuelos ref. mixto 2",
+        "entry": "Pañuelos mixto 2",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -213267,7 +213267,7 @@
         "department": "Hombre",
         "category": "Zapatos",
         "ref": "44730017",
-        "entry": "Oxford ref. ido",
+        "entry": "Oxford ido",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -217656,12 +217656,12 @@
         "id": 2807
     },
     {
-        "name": "Mocasines Ref. Majmoc002",
+        "name": "Mocasines Majmoc002",
         "price": "149900.00",
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30680049",
-        "entry": "Mocasines Ref. Majmoc002",
+        "entry": "Mocasines Majmoc002",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -225065,7 +225065,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30710021",
-        "entry": "Tacos Ref. Teo-12",
+        "entry": "Tacos Teo-12",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
@@ -233269,7 +233269,7 @@
         "department": "Mujer",
         "category": "Zapatos",
         "ref": "30680032",
-        "entry": "Mocasines Ref. 100015",
+        "entry": "Mocasines 100015",
         "specifications": [
             {
                 "title": "Especificaciones SIC",
