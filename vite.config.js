@@ -6,8 +6,13 @@ export default defineConfig({
     plugins: [
         laravel({
             input: ['resources/js/app.jsx', 'resources/css/filament/admin/theme.css'],
-            refresh: true
+            refresh: true,
+            buildDirectory: 'build',
         }),
         react(),
     ],
+    build: {
+        manifest: true,
+        outDir: 'public/build',
+    },
 });

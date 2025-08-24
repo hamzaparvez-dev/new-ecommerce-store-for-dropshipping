@@ -19,3 +19,37 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# Composer
+composer.phar
+composer.lock
+
+# Package manager lock files
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Database
+*.sqlite
+*.sqlite-journal
+database/database.sqlite
+
+# Logs
+*.log
+storage/logs/*.log
+
+# Cache
+bootstrap/cache/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Build outputs
+/dist
+/build
